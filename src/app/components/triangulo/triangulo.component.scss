@@ -1,0 +1,53 @@
+.contenedor-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.imagen-lado {
+  flex: 0 0 auto;
+}
+
+.imagen-lado ion-img {
+  max-width: 200px;
+  height: auto;
+}
+
+.texto-lado {
+  flex: 1;
+}
+
+.descripcion {
+  font-size: 14px;
+  margin: 0 0 8px 0;
+
+}
+
+.pi {
+  margin: 4px 0;
+}
+
+
+
+ion-item {
+  margin-bottom: 8px;
+}
+
+ion-button {
+  margin-top: 8px;
+}
+
+.resultado {
+  margin-top: 20px;
+  padding: 16px;
+  background-color: #e8f5e9;
+  border-radius: 8px;
+  text-align: center;
+  
+}
+
+.resultado h2 {
+  margin: 0;
+  font-size: 18px;
+  color: black;
+}
